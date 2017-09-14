@@ -20,3 +20,6 @@ Things to mention in your issue of the proposal:
 * About the speaker.
 * Social Links to your profile.
 * Slides to your presentation (if any)
+
+## Event Posters
+Pull requests for the addition of event posters will only be accepted by their respective designers for kind acknowledgement of their contribution to the community. 
