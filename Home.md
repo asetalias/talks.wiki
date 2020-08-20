@@ -23,7 +23,7 @@ ALiAS is now a platform for upcoming developers for finding exposure by meeting 
 * [Youtube](https://www.youtube.com/channel/UCKkyqEMLFW3jz-q3nJIFL3g)
 * [Mailing List](https://groups.google.com/forum/#!forum/amity-linux-group)
 * Email: [asetalias1@gmail.com](mailto:asetalias1@gmail.com)
-* [Slack](https://join.slack.com/t/asetalias/shared_invite/MjIxNTY0MjA0MjYyLTE1MDE2MTAyOTYtOThiMDFkNzAxYg) (PS: Join us here only if you wish to work with us on projects and are not looking forward to spam posting for no reason at all.) 
+* [Slack](https://join.slack.com/t/asetalias/shared_invite/zt-4bzpg0c0-YsPRbrnO9yrXklz_sms9ag) (PS: Join us here only if you wish to work with us on projects and are not looking forward to spam posting for no reason at all.) 
 * [Instagram](https://www.instagram.com/asetalias/)
 
 ## Information regarding previous events
